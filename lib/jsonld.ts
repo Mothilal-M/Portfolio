@@ -239,9 +239,12 @@ export function projectsSchema() {
         applicationCategory: "WebApplication",
         operatingSystem: "All",
         author: { "@id": PERSON_ID },
-        url: p.links.live || p.links.repo || site.url,
         keywords: p.tags.join(", "),
       };
+
+      // Only advertise a URL when the project has a real destination.
+      const url = p.links.live || p.links.repo;
+      if (url) item.url = url;
 
       if (p.links.video) {
         item.video = {
