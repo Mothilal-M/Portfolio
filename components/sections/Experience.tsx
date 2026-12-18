@@ -57,6 +57,16 @@ export function Experience() {
                   {entry.location}
                 </p>
                 <p className="mt-4 max-w-2xl leading-relaxed text-muted">{entry.description}</p>
+                {entry.highlights && (
+                  <ul className="mt-5 max-w-2xl space-y-2">
+                    {entry.highlights.map((h) => (
+                      <li key={h} className="relative pl-5 text-sm leading-relaxed text-muted">
+                        <span aria-hidden className="absolute left-0 top-[0.6em] h-1 w-1 rounded-full bg-accent" />
+                        {h}
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </li>
             ))}
           </ol>

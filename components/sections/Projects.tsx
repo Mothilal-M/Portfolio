@@ -6,6 +6,7 @@ const SIZE_CLASSES: Record<string, string> = {
   lg: "md:col-span-2",
   tall: "md:row-span-2",
   wide: "md:col-span-2",
+  sm: "",
 };
 
 export function Projects() {
