@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { person, site, timeline, skillCategories, projects } from "@/lib/content";
+import { person, site, timeline, skillCategories, projects, resumeExtras } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: `Resume — ${person.name} | ${person.role} & Python Developer`,
-  description: `Official resume of ${person.name}, ${person.role} at ${person.company}. Specializing in Python, FastAPI, GCP cloud infrastructure, and scalable microservices.`,
+  title: `Resume — ${person.name} | ${person.headline}`,
+  description: `Official resume of ${person.name}, ${person.role} at ${person.company}. Python backend and GenAI engineer: FastAPI microservices, LLM/RAG features, LangGraph, GCP, Docker and Kubernetes.`,
   alternates: {
     canonical: "/resume",
   },
@@ -26,6 +26,7 @@ export default function ResumePage() {
       "@type": "Person",
       name: person.name,
       jobTitle: person.role,
+      description: person.summary,
       worksFor: { "@type": "Organization", name: person.company },
       email: person.email,
       telephone: person.phone,
@@ -53,6 +54,13 @@ export default function ResumePage() {
             </Link>
 
             <div className="flex items-center gap-3">
+              <a
+                href="/Mothilal_M_Resume.pdf"
+                download
+                className="rounded-full border border-accent bg-accent px-4 py-2 font-mono text-xs uppercase tracking-wider text-base transition-opacity hover:opacity-80"
+              >
+                Download PDF ↓
+              </a>
               <Link
                 href={person.links.linkedin}
                 target="_blank"
@@ -72,6 +80,9 @@ export default function ResumePage() {
                   {person.name}
                 </h1>
                 <p className="mt-2 font-mono text-sm tracking-wide text-accent print:text-black">
+                  {person.headline}
+                </p>
+                <p className="mt-1 font-mono text-xs text-muted print:text-black/70">
                   {person.role} · {person.company}
                 </p>
               </div>
@@ -131,10 +142,7 @@ export default function ResumePage() {
               [01] Professional Summary
             </h2>
             <p className="mt-4 leading-relaxed text-muted print:text-black">
-              Software Engineer and Python Developer specializing in backend systems,
-              FastAPI microservices, Docker containerization, and cloud infrastructure on Google
-              Cloud Platform (GCP). Experienced in building resilient, high-speed APIs, database
-              scaling, and zero-drift deployments for fast-moving product teams.
+              {person.summary}
             </p>
           </section>
 
@@ -159,9 +167,17 @@ export default function ResumePage() {
                     <p className="mt-1 font-mono text-xs text-muted print:text-black/80">
                       {job.org} · {job.location}
                     </p>
-                    <p className="mt-3 text-sm leading-relaxed text-muted print:text-black">
-                      {job.description}
-                    </p>
+                    {job.highlights ? (
+                      <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-muted marker:text-accent print:text-black">
+                        {job.highlights.map((h) => (
+                          <li key={h}>{h}</li>
+                        ))}
+                      </ul>
+                    ) : (
+                      <p className="mt-3 text-sm leading-relaxed text-muted print:text-black">
+                        {job.description}
+                      </p>
+                    )}
                   </div>
                 ))}
             </div>
@@ -216,7 +232,7 @@ export default function ResumePage() {
           </section>
 
           {/* Featured Projects */}
-          <section className="py-8">
+          <section className="border-b border-border py-8 print:border-black/20">
             <h2 className="font-mono text-xs uppercase tracking-[0.25em] text-accent print:text-black">
               [05] Selected Projects
             </h2>
@@ -250,9 +266,17 @@ export default function ResumePage() {
                       )}
                     </div>
                   </div>
-                  <p className="mt-2 text-xs leading-relaxed text-muted print:text-black">
-                    {p.problem} {p.outcome}
-                  </p>
+                  {p.highlights ? (
+                    <ul className="mt-2 list-disc space-y-1 pl-5 text-xs leading-relaxed text-muted print:text-black">
+                      {p.highlights.map((h) => (
+                        <li key={h}>{h}</li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p className="mt-2 text-xs leading-relaxed text-muted print:text-black">
+                      {p.problem} {p.outcome}
+                    </p>
+                  )}
                   <p className="mt-3 font-mono text-[0.6875rem] text-muted print:text-black/60">
                     Stack: {p.tags.join(", ")}
                   </p>
@@ -261,10 +285,25 @@ export default function ResumePage() {
             </div>
           </section>
 
+          {/* Additional */}
+          <section className="py-8">
+            <h2 className="font-mono text-xs uppercase tracking-[0.25em] text-accent print:text-black">
+              [06] Additional
+            </h2>
+            <ul className="mt-4 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-muted print:text-black">
+              {resumeExtras.map((item) => (
+                <li key={item.label}>
+                  <span className="font-semibold text-text print:text-black">{item.label}:</span>{" "}
+                  {item.value}
+                </li>
+              ))}
+            </ul>
+          </section>
+
           {/* Footer note */}
           <footer className="border-t border-border pt-8 font-mono text-xs text-muted print:hidden">
             <p>
-              Available for full-time backend and platform engineering roles. Reach out at{" "}
+              Available for full-time backend, GenAI and platform engineering roles. Reach out at{" "}
               <a href={`mailto:${person.email}`} className="text-accent underline">
                 {person.email}
               </a>

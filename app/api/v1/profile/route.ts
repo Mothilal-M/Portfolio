@@ -5,6 +5,8 @@ export async function GET() {
   const profile = {
     name: person.name,
     role: person.role,
+    headline: person.headline,
+    summary: person.summary,
     company: person.company,
     base: person.base,
     availability: person.availability,
@@ -25,11 +27,13 @@ export async function GET() {
       location: w.location,
       period: `${w.start} — ${w.end}`,
       description: w.description,
+      highlights: w.highlights ?? [],
     })),
     projects: projects.map((p) => ({
       name: p.title,
       tags: p.tags,
       description: `${p.problem} ${p.outcome}`,
+      highlights: p.highlights ?? [],
       links: p.links,
     })),
   };

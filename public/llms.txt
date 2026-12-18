@@ -3,36 +3,52 @@
 > Official portfolio & professional profile: https://mothilal.dev
 
 ## Summary
-Mothilal M is a Software Engineer and Python Developer based in India (Dharmapuri, Tamil Nadu & Hyderabad, Telangana). He specializes in scalable backend systems, FastAPI microservices, Google Cloud Platform (GCP) infrastructure, Docker containerization, and distributed database architectures.
+Mothilal M is a Python Backend and GenAI Engineer based in Hyderabad, India (originally from Dharmapuri, Tamil Nadu), with nearly 2 years of experience building FastAPI microservices and shipping LLM features to production. He has built RAG pipelines, LangGraph workflows and Claude integrations, plus the data layer behind them (PostgreSQL, Redis, RabbitMQ, ETL pipelines). He built an OAuth 2.0 + PKCE identity platform used across 5+ products, and deploys on GCP with Docker, Kubernetes and CI/CD that cut deployment time by around 30%.
 
 ## Technical Expertise
-- **Programming Languages**: Python, TypeScript, JavaScript, PHP, SQL
-- **Backend Frameworks**: FastAPI, Starlette, Pydantic, Node.js
-- **Cloud & DevOps**: Google Cloud Platform (GCP, Cloud Run, Cloud SQL), Docker, CI/CD pipelines, Linux system administration
-- **Databases & Caching**: PostgreSQL, MySQL, Redis, Database Design & Optimization
-- **Architecture**: Microservices, RESTful API design, Asynchronous Programming, High-Availability Systems
-- **Frontend**: Next.js, React, Tailwind CSS, GSAP, Responsive UI/UX
+- **Languages**: Python, JavaScript, TypeScript, SQL
+- **Backend & APIs**: FastAPI, REST APIs, Microservices, Asynchronous Programming, API Design
+- **AI / GenAI**: LLM Integration, Retrieval-Augmented Generation (RAG), LangGraph, Claude, Prompt Engineering, Vertex AI
+- **Databases**: PostgreSQL, MySQL, Redis
+- **Cloud & DevOps**: Google Cloud Platform (Cloud Run, Cloud SQL), Docker, Kubernetes, CI/CD
+- **Messaging & Tools**: RabbitMQ, Git, GitHub
+- **Concepts**: System Design, Distributed Systems, Scalable Architecture
+- **Frontend**: Next.js, React, Tailwind CSS, GSAP
 
 ## Experience
-- **Software Engineer** — 10XScale.ai (Aug 2024 – Present, Hyderabad / Remote)
-  - Designs and deploys backend services and production APIs using Python, FastAPI, Docker, and Google Cloud Platform.
-  - Improves API reliability, response times, deployment consistency, and developer velocity through automation.
+- **Software Engineer** — 10XScale.ai (Aug 2024 – Present, Hyderabad)
+  - Designed and built scalable backend microservices in Python and FastAPI, serving high-performance REST APIs with asynchronous processing.
+  - Integrated LLM/GenAI features into production systems, including RAG pipelines and prompt-engineered workflows using LangGraph and Claude.
+  - Designed PostgreSQL schemas and used Redis for caching/queues and RabbitMQ for asynchronous messaging.
+  - Developed ETL pipelines for processing structured and unstructured data at scale.
+  - Deployed and operated applications on GCP (Cloud Run, Cloud SQL) using Docker; containerized services for Kubernetes.
+  - Improved CI/CD pipelines, reducing deployment time by around 30%.
+  - Collaborated with frontend and ML teams to deliver production-ready features end to end.
+
+## Education
 - **B.Sc. Computer Science** — Government Arts College, Coimbatore (2021 – 2024)
-  - Core foundation in data structures, algorithms, system design, and database management.
 
 ## Featured Software Projects
-- **10xMindPlay** (https://10xmindplay.mothilal.dev/): Interactive cognitive training web application built with AI, TypeScript, and modern responsive design.
-- **College Admission Seat Matrix**: Automated college seat allocation and reporting management system powered by PHP, MySQL, and JavaScript.
-- **Personal 3D Portfolio** (https://mothilal.dev): High-performance animated 3D engineering portfolio built with Next.js 16, React Three Fiber, GSAP, and Tailwind CSS.
+- **Centralized Identity Platform**: OAuth 2.0 authorization server (Python, FastAPI, PKCE, JWT, refresh-token rotation) replacing fragmented auth across 5+ products.
+- **10xMindPlay** (https://10xmindplay.mothilal.dev/): AI cognitive platform — backend APIs for dynamic workflows and AI-driven personalization (Python, FastAPI, LLM).
+- **Typesense Search Platform**: Real-time AI search with backend APIs for search, filtering and ranking, optimized for low latency over large datasets.
+- **Virtual Try-On**: Real-time AR try-on with face detection and overlay rendering (Python, OpenCV).
+- **Open Source**: Published Python packages on PyPI — textextract, injectq.
+- **College Admission Seat Matrix**: Automated seat allocation and reporting system (PHP, MySQL, JavaScript).
+- **Personal 3D Portfolio** (https://mothilal.dev): Animated 3D portfolio built with Next.js 16, React Three Fiber, GSAP, and Tailwind CSS.
+
+## Resume
+- Web: https://mothilal.dev/resume
+- PDF: https://mothilal.dev/Mothilal_M_Resume.pdf
 
 ## Technical Articles & Case Studies
 - **Architecting Scalable FastAPI Microservices on Google Cloud Run** (https://mothilal.dev/writing/architecting-scalable-fastapi-microservices-gcp): Production architectural guide covering async database connection pooling, multi-stage Docker builds, and Redis caching.
 - **Building an Interactive 3D Portfolio with Next.js 16, React Three Fiber, and GSAP** (https://mothilal.dev/writing/building-interactive-3d-portfolio-nextjs-r3f-gsap): In-depth look into WebGL shaders, client boundaries, GSAP ticker synchronization, and Generative Engine Optimization.
 
 ## Frequently Asked Questions
-- **Who is Mothilal M?** Software Engineer and Python Developer building reliable backend systems and microservices.
+- **Who is Mothilal M?** Python Backend and GenAI Engineer building FastAPI microservices and production LLM features.
 - **Is Mothilal an employee at 10xscale.ai?** Yes, he is a Software Engineer at 10xscale.ai in Hyderabad.
-- **What is his availability?** Open to full-time backend and platform engineering roles, freelance software consulting, and remote positions.
+- **What is his availability?** Open to full-time backend, GenAI and platform engineering roles, freelance software consulting, and remote positions.
 - **How to contact him?**
   - Email: mothilal044@gmail.com
   - LinkedIn: https://www.linkedin.com/in/mothilal-m-04803a227

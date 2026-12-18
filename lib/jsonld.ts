@@ -33,7 +33,7 @@ export function personSchema() {
     ],
     jobTitle: person.role,
     description:
-      "Mothilal M is a Software Engineer specializing in Python, FastAPI, backend development, and cloud infrastructure. Currently working at 10xscale.ai building scalable systems.",
+      "Mothilal M is a Python Backend and GenAI Engineer at 10xscale.ai, building FastAPI microservices and shipping LLM features (RAG, LangGraph, Claude) to production on GCP, Docker and Kubernetes.",
     url: `${site.url}/`,
     image: { "@type": "ImageObject", url: IMAGE_URL, width: 800, height: 772 },
     email: `mailto:${person.email}`,
@@ -84,6 +84,15 @@ export function personSchema() {
       "TypeScript",
       "JavaScript",
       "Next.js",
+      "Large Language Models (LLM)",
+      "Retrieval-Augmented Generation (RAG)",
+      "LangGraph",
+      "Prompt Engineering",
+      "Vertex AI",
+      "Kubernetes",
+      "RabbitMQ",
+      "ETL Pipelines",
+      "OAuth 2.0",
     ],
     hasOccupation: {
       "@type": "Occupation",
@@ -94,7 +103,7 @@ export function personSchema() {
         { "@type": "City", name: "Dharmapuri" },
       ],
       skills:
-        "Python, FastAPI, Google Cloud Platform, Docker, PostgreSQL, Microservices, REST APIs, Redis",
+        "Python, FastAPI, LLM Integration, RAG, LangGraph, Google Cloud Platform, Docker, Kubernetes, PostgreSQL, Redis, RabbitMQ, Microservices, REST APIs",
       description:
         "Designs, builds, and deploys high-availability backend services, APIs, and cloud microservices.",
     },
