@@ -29,14 +29,19 @@ async function submitIndexNow() {
     });
 
     console.log(`IndexNow response status: ${res.status} ${res.statusText}`);
-    if (res.ok || res.status === 200 || res.status === 202) {
+    // IndexNow answers 200 (OK) or 202 (accepted, key validation pending).
+    // Anything else (400 bad request, 403 key invalid, 422 URLs not on host,
+    // 429 too many requests) means search engines were NOT notified.
+    if (res.status === 200 || res.status === 202) {
       console.log("✓ Successfully submitted mothilal.dev to IndexNow! Search engines notified.");
     } else {
       const text = await res.text();
-      console.log("IndexNow response body:", text);
+      console.error("IndexNow response body:", text);
+      process.exitCode = 1;
     }
   } catch (err) {
     console.error("IndexNow submission failed:", err);
+    process.exitCode = 1;
   }
 }
 
